@@ -1,0 +1,7 @@
+C:\Users\tanulo\Desktop\gyakMunka\gyakMunka\elso\bin\Debug\elso.exe.config
+C:\Users\tanulo\Desktop\gyakMunka\gyakMunka\elso\bin\Debug\elso.exe
+C:\Users\tanulo\Desktop\gyakMunka\gyakMunka\elso\bin\Debug\elso.pdb
+C:\Users\tanulo\Desktop\gyakMunka\gyakMunka\elso\obj\Debug\elso.csprojAssemblyReference.cache
+C:\Users\tanulo\Desktop\gyakMunka\gyakMunka\elso\obj\Debug\elso.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\Desktop\gyakMunka\gyakMunka\elso\obj\Debug\elso.exe
+C:\Users\tanulo\Desktop\gyakMunka\gyakMunka\elso\obj\Debug\elso.pdb

@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.29102.190
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "elso", "elso\elso.csproj", "{F747E2B8-EE4B-4AC1-A948-9AD60393ACFA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "masodik", "masodik\masodik.csproj", "{F3CD7319-B1DD-4418-8987-88745FFB3127}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "harmadik", "harmadik\harmadik.csproj", "{D3426AC8-FD7D-4C7F-8654-D273797BB729}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F747E2B8-EE4B-4AC1-A948-9AD60393ACFA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F747E2B8-EE4B-4AC1-A948-9AD60393ACFA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F747E2B8-EE4B-4AC1-A948-9AD60393ACFA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F747E2B8-EE4B-4AC1-A948-9AD60393ACFA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F3CD7319-B1DD-4418-8987-88745FFB3127}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F3CD7319-B1DD-4418-8987-88745FFB3127}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F3CD7319-B1DD-4418-8987-88745FFB3127}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F3CD7319-B1DD-4418-8987-88745FFB3127}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D3426AC8-FD7D-4C7F-8654-D273797BB729}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D3426AC8-FD7D-4C7F-8654-D273797BB729}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D3426AC8-FD7D-4C7F-8654-D273797BB729}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D3426AC8-FD7D-4C7F-8654-D273797BB729}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {71356904-25ED-4E47-9A16-D4B9C0A486FD}
+	EndGlobalSection
+EndGlobal

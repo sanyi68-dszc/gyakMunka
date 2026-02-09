@@ -1,0 +1,6 @@
+C:\Users\tanulo\Desktop\gyakMunka\gyakMunka\masodik\bin\Debug\masodik.exe.config
+C:\Users\tanulo\Desktop\gyakMunka\gyakMunka\masodik\bin\Debug\masodik.exe
+C:\Users\tanulo\Desktop\gyakMunka\gyakMunka\masodik\bin\Debug\masodik.pdb
+C:\Users\tanulo\Desktop\gyakMunka\gyakMunka\masodik\obj\Debug\masodik.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\Desktop\gyakMunka\gyakMunka\masodik\obj\Debug\masodik.exe
+C:\Users\tanulo\Desktop\gyakMunka\gyakMunka\masodik\obj\Debug\masodik.pdb

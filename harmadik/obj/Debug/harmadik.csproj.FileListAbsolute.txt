@@ -1,0 +1,6 @@
+C:\Users\tanulo\Desktop\gyakMunka\gyakMunka\harmadik\bin\Debug\harmadik.exe.config
+C:\Users\tanulo\Desktop\gyakMunka\gyakMunka\harmadik\bin\Debug\harmadik.exe
+C:\Users\tanulo\Desktop\gyakMunka\gyakMunka\harmadik\bin\Debug\harmadik.pdb
+C:\Users\tanulo\Desktop\gyakMunka\gyakMunka\harmadik\obj\Debug\harmadik.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\Desktop\gyakMunka\gyakMunka\harmadik\obj\Debug\harmadik.exe
+C:\Users\tanulo\Desktop\gyakMunka\gyakMunka\harmadik\obj\Debug\harmadik.pdb
